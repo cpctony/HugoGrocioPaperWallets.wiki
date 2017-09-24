@@ -1,0 +1,1 @@
+This option includes using BIP38 private keys where the private key is capable of having a secure password.  Basically, The users transfer ownership of paperwallets by allowing their cell-phone app to alter/update their BIP38 password to new owners.  Simultaneously, the new owner's app assigns a pre-defined password. Once confirmed the new owner is validated as the new owner.
